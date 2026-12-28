@@ -44,6 +44,24 @@ msgstr "32 bitov/pixel"
 msgid "8 bit"
 msgstr "8 bitov"
 
+msgid "A font from {installed} is being removed. Try again when that finishes."
+msgstr ""
+
+msgid "A font installed outside the font store already has the name of {family} or of one of its styles, and the font store can't replace it. To install the {source} version, first remove that font with your system's font tools."
+msgstr ""
+
+msgid "A font installed outside the font store has this name. Remove it with your system's font tools to install this one."
+msgstr ""
+
+msgid "A newer font list couldn't be used in full, so the list in use stays."
+msgstr ""
+
+msgid "A newer font list failed its check, so it wasn't used."
+msgstr ""
+
+msgid "A newer font list needs an app update."
+msgstr ""
+
 msgid "About"
 msgstr "O aplikácii"
 
@@ -175,6 +193,12 @@ msgstr "Všetky strany"
 msgid "All Slices"
 msgstr "Všetky výrezy"
 
+msgid "Allow Downloads"
+msgstr ""
+
+msgid "Allow font downloads?"
+msgstr ""
+
 #, fuzzy
 msgid "Alpha"
 msgstr "Alfa"
@@ -212,6 +236,9 @@ msgstr "Animácia"
 #, fuzzy
 msgid "Animation effects"
 msgstr "Animačné efekty"
+
+msgid "Answer the question about downloads first."
+msgstr ""
 
 #, fuzzy
 msgid "Anti-Alias"
@@ -254,6 +281,12 @@ msgstr "Použiť množinu údajov"
 
 msgid "Apply to:"
 msgstr "Použiť na:"
+
+msgid "Apply {family}"
+msgstr ""
+
+msgid "Apply {style}"
+msgstr ""
 
 #, fuzzy
 msgid "Arc"
@@ -555,8 +588,20 @@ msgstr "Vrecovina"
 msgid "Calculate"
 msgstr "Vypočítať"
 
+msgid "Can't open the font list"
+msgstr ""
+
 msgid "Cancel"
 msgstr "Zrušiť"
+
+msgid "Cancel the download"
+msgstr ""
+
+msgid "Cancel the download of {family}"
+msgstr ""
+
+msgid "Cancel the download of {style}"
+msgstr ""
 
 #, fuzzy
 msgid "Canvas"
@@ -920,6 +965,12 @@ msgstr "Rohy"
 msgid "Correction"
 msgstr "Korekcia"
 
+msgid "Couldn't check for a newer font list. Showing the built-in list."
+msgstr ""
+
+msgid "Couldn't check for a newer font list. Showing the list from {date}."
+msgstr ""
+
 #, fuzzy
 msgid "Couldn't open {name}: {e}"
 msgstr "Nepodarilo sa otvoriť {name}: {e}"
@@ -929,6 +980,12 @@ msgstr "Nepodarilo sa otvoriť {name}: {e}"
 msgctxt "@msg"
 msgid "Couldn't open {name}: {e}"
 msgstr "Nepodarilo sa otvoriť {name}: {e}"
+
+msgid "Couldn't remove copies from your system's fonts folder: {error}"
+msgstr ""
+
+msgid "Couldn't save where this family should be available: {error}"
+msgstr ""
 
 msgid "Country"
 msgstr "Krajina"
@@ -944,6 +1001,9 @@ msgstr "Hĺbka prasklín"
 #, fuzzy
 msgid "Crack Spacing"
 msgstr "Rozstup prasklín"
+
+msgid "Craft apps stop using this font. Documents that use it show another font in its place."
+msgstr ""
 
 msgid "Create"
 msgstr "Vytvoriť"
@@ -1278,8 +1338,14 @@ msgstr "Nadol"
 msgid "Download"
 msgstr "Stiahnuť"
 
+msgid "Download canceled."
+msgstr ""
+
 msgid "Draft"
 msgstr "Koncept"
+
+msgid "Drag tools to or from the toolbar."
+msgstr ""
 
 msgid "Draw"
 msgstr "Kresliť"
@@ -1599,6 +1665,16 @@ msgstr "Výplň:"
 msgid "Filter"
 msgstr "Filter"
 
+msgid "Filters are narrowing the list. Clear them to search every font."
+msgstr ""
+
+msgctxt "@plural"
+msgid "Filters: {n} on"
+msgid_plural "Filters: {n} on"
+msgstr[0] ""
+msgstr[1] ""
+msgstr[2] ""
+
 msgid "Find"
 msgstr "Nájsť"
 
@@ -1666,6 +1742,9 @@ msgstr "Priečinok"
 
 msgid "Font"
 msgstr "Písmo"
+
+msgid "Font list from {date}"
+msgstr ""
 
 msgid "Font Size"
 msgstr "Veľkosť písma"
@@ -1951,6 +2030,9 @@ msgstr "Skryť všetko"
 msgid "Hide Grid"
 msgstr "Skryť mriežku"
 
+msgid "Hide installed fonts"
+msgstr ""
+
 #, fuzzy
 msgid "Hide Others"
 msgstr "Skryť ostatné"
@@ -2003,6 +2085,9 @@ msgstr "Vodorovne"
 msgid "Horizontal scale"
 msgstr "Vodorovná mierka"
 
+msgid "Horizontal scroll bar"
+msgstr ""
+
 #, fuzzy
 msgid "Horizontally"
 msgstr "Vodorovne"
@@ -2052,6 +2137,9 @@ msgstr "Importovať"
 msgid "Import…"
 msgstr "Importovať…"
 
+msgid "In toolbar"
+msgstr ""
+
 msgid "Inches"
 msgstr "Palce"
 
@@ -2084,6 +2172,9 @@ msgstr "Vnútri"
 
 msgid "Inspect Document"
 msgstr "Skontrolovať dokument"
+
+msgid "Install All"
+msgstr ""
 
 #, fuzzy
 msgid "Install Plug-in"
@@ -2273,6 +2364,9 @@ msgstr "Vľavo"
 msgid "Left Diagonal"
 msgstr "Ľavá uhlopriečka"
 
+msgid "Left in your system's fonts folder because the copies changed: {files}"
+msgstr ""
+
 #, fuzzy
 msgid "Left to Right"
 msgstr "Zľava doprava"
@@ -2334,6 +2428,9 @@ msgstr "Knižnice"
 #, fuzzy
 msgid "Library"
 msgstr "Knižnica"
+
+msgid "License text"
+msgstr ""
 
 msgid "Light"
 msgstr "Svetlé"
@@ -2658,6 +2755,12 @@ msgstr "Monochromatické"
 msgid "More"
 msgstr "Viac"
 
+msgid "More Install All options"
+msgstr ""
+
+msgid "More options for {family}"
+msgstr ""
+
 #, fuzzy
 msgid "Mosaic"
 msgstr "Mozaika"
@@ -2799,6 +2902,9 @@ msgstr "Žiadny dokument"
 msgid "No document open"
 msgstr "Nie je otvorený žiadny dokument"
 
+msgid "No fonts match “{text}”"
+msgstr ""
+
 msgid "No limit"
 msgstr "Bez obmedzenia"
 
@@ -2891,6 +2997,9 @@ msgstr "Zapnuté"
 #, fuzzy
 msgid "Only Web Colors"
 msgstr "Iba webové farby"
+
+msgid "Only you can make this change, with your own click or key press. An automation client can't."
+msgstr ""
 
 #, fuzzy
 msgid "Opacity"
@@ -3245,6 +3354,9 @@ msgstr "Tlak"
 msgid "Preview"
 msgstr "Ukážka"
 
+msgid "Preview of {family} unavailable"
+msgstr ""
+
 msgid "Previous"
 msgstr "Predchádzajúci"
 
@@ -3451,6 +3563,9 @@ msgstr "Odstrániť pozadie"
 msgid "Remove from favorites"
 msgstr "Odstrániť z obľúbených"
 
+msgid "Remove {family}?"
+msgstr ""
+
 msgid "Rename"
 msgstr "Premenovať"
 
@@ -3469,6 +3584,9 @@ msgstr "Opakovať"
 
 msgid "Replace"
 msgstr "Nahradiť"
+
+msgid "Replace {family}?"
+msgstr ""
 
 msgid "Replace:"
 msgstr "Nahradiť:"
@@ -3494,6 +3612,9 @@ msgstr "Obnoviť"
 msgid "Reset Preferences"
 msgstr "Obnoviť predvoľby"
 
+msgid "Reset Zero Point"
+msgstr ""
+
 msgid "Reset…"
 msgstr "Obnoviť…"
 
@@ -3504,6 +3625,9 @@ msgstr "Zmeniť veľkosť okna panela"
 #, fuzzy
 msgid "Resize panels"
 msgstr "Zmeniť veľkosť panelov"
+
+msgid "Resize views"
+msgstr ""
 
 #, fuzzy
 msgid "Resolution"
@@ -3594,6 +3718,12 @@ msgstr "Riadky"
 msgid "Ruler"
 msgstr "Pravítko"
 
+msgid "Ruler origin"
+msgstr ""
+
+msgid "Ruler units"
+msgstr ""
+
 #, fuzzy
 msgid "Rulers"
 msgstr "Pravítka"
@@ -3605,9 +3735,15 @@ msgstr "Pravítka a mriežky"
 msgid "Russian"
 msgstr "Ruština"
 
+msgid "Same name installed"
+msgstr ""
+
 #, fuzzy
 msgid "Sample Size"
 msgstr "Veľkosť vzorky"
+
+msgid "Samples load when you reconnect."
+msgstr ""
 
 #, fuzzy
 msgid "Sandstone"
@@ -3695,8 +3831,23 @@ msgstr "Režim obrazovky"
 msgid "Scripts"
 msgstr "Indexy"
 
+msgid "Scroll down"
+msgstr ""
+
+msgid "Scroll left"
+msgstr ""
+
+msgid "Scroll right"
+msgstr ""
+
+msgid "Scroll up"
+msgstr ""
+
 msgid "Search"
 msgstr "Hľadať"
+
+msgid "Search Tools"
+msgstr ""
 
 #, fuzzy
 msgid "Security"
@@ -3708,6 +3859,9 @@ msgstr "Segmenty"
 
 msgid "Select"
 msgstr "Vybrať"
+
+msgid "Select a font to see its styles."
+msgstr ""
 
 msgid "Select All"
 msgstr "Vybrať všetko"
@@ -3843,6 +3997,12 @@ msgstr "Zobraziť vodiace čiary"
 msgid "Show in Folder"
 msgstr "Zobraziť v priečinku"
 
+msgid "Show Installed"
+msgstr ""
+
+msgid "Show License Text"
+msgstr ""
+
 #, fuzzy
 msgid "Show Mask"
 msgstr "Zobraziť masku"
@@ -3850,6 +4010,9 @@ msgstr "Zobraziť masku"
 #, fuzzy
 msgid "Show Mesh"
 msgstr "Zobraziť sieť"
+
+msgid "Show Notice"
+msgstr ""
 
 #, fuzzy
 msgid "Show Rulers"
@@ -3956,6 +4119,9 @@ msgstr "Mäkkosť"
 #, fuzzy
 msgid "Solarize"
 msgstr "Solarizovať"
+
+msgid "Some styles haven't been copied to your system's fonts folder yet"
+msgstr ""
 
 msgid "Sort"
 msgstr "Zoradiť"
@@ -4216,18 +4382,36 @@ msgstr "Text:"
 msgid "Texture"
 msgstr "Textúra"
 
+msgid "The font list offered is older than the one in use, so it wasn't used."
+msgstr ""
+
+msgid "The fonts for {families} couldn't be updated in your system's fonts folder. Open a family to see why."
+msgstr ""
+
+msgid "The list on this computer is damaged. Your installed fonts still work."
+msgstr ""
+
 msgid "The passwords don't match."
 msgstr "Heslá sa nezhodujú."
+
+msgid "The {source} family of this name is installed. Install offers to replace it."
+msgstr ""
 
 #, fuzzy
 msgid "Theme"
 msgstr "Téma"
+
+msgid "There are no font files to remove."
+msgstr ""
 
 msgid "Thickness"
 msgstr "Hrúbka"
 
 msgid "This document has no bookmarks."
 msgstr "Tento dokument nemá žiadne záložky."
+
+msgid "This family comes from a source you added ({url}). Craft doesn't review its fonts or their licenses."
+msgstr ""
 
 #, fuzzy
 msgid "Threshold"
@@ -4338,6 +4522,9 @@ msgstr "Vytvoriť presahy…"
 
 msgid "Triangle"
 msgstr "Trojuholník"
+
+msgid "Try {family} again"
+msgstr ""
 
 #, fuzzy
 msgid "Turbulent"
@@ -4463,6 +4650,9 @@ msgstr "Zvisle"
 
 msgid "Vertical Alignment"
 msgstr "Zvislé zarovnanie"
+
+msgid "Vertical scroll bar"
+msgstr ""
 
 #, fuzzy
 msgid "Vertical Type Tool"
@@ -4609,6 +4799,9 @@ msgstr "Áno"
 msgid "yesterday"
 msgstr "včera"
 
+msgid "You're offline"
+msgstr ""
+
 msgid "Your changes will be lost if you don't save them."
 msgstr "Ak zmeny neuložíte, stratia sa."
 
@@ -4632,6 +4825,27 @@ msgstr "Oddialiť"
 #, fuzzy
 msgid "Zoom Tool"
 msgstr "Lupa"
+
+msgid "{family} can't be installed"
+msgstr ""
+
+msgid "{family} couldn't be removed: {error}"
+msgstr ""
+
+msgid "{family} from {installed} is being installed. When that is done, you can replace it with the {source} version."
+msgstr ""
+
+msgid "{family} is already installed from {installed}. Replace it with the {source} version?"
+msgstr ""
+
+msgid "{family} is installed."
+msgstr ""
+
+msgid "{family} is {size} from {host}, the server of {source}, a source you added. Your answer applies to every ArtCraft app."
+msgstr ""
+
+msgid "{family} is {size} from {source}. Your answer applies to every ArtCraft app."
+msgstr ""
 
 #, fuzzy
 msgctxt "unit"
@@ -4729,6 +4943,21 @@ msgstr "{n} TB"
 msgctxt "unit"
 msgid "{n} TiB"
 msgstr "{n} TiB"
+
+msgid "{shown} of {total} families"
+msgstr ""
+
+msgid "{styles}, {size}"
+msgstr ""
+
+msgid "{what}, {percent}% of {size}"
+msgstr ""
+
+msgid "{what}: {error}"
+msgstr ""
+
+msgid "↑↓ navigate  Enter run  Esc close"
+msgstr ""
 
 #, fuzzy
 msgid "−Bin"
